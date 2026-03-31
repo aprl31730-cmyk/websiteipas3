@@ -1,0 +1,24 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #e8f5e9;
+}
+
+.menu a {
+  display: block;
+  margin: 10px;
+  padding: 10px;
+  background: green;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+}
+
+button {
+  margin: 10px;
+  padding: 10px 20px;
+  background: darkgreen;
+  color: white;
+  border: none;
+  border-radius: 10px;
+}
